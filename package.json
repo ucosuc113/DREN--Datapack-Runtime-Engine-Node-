@@ -1,0 +1,15 @@
+{
+  "name": "dren-minecraft-blockly-ide",
+  "version": "0.1.0",
+  "description": "Electron frontend with Python backend for Minecraft datapack block IDE",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start-electron": "electron .",
+    "start-backend": "py -3 -u backend/server.py"
+  },
+  "devDependencies": {
+    "electron": "^26.0.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DREN Datapack IDE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="splash" class="splash-screen">
+    <div class="splash-card">
+      <div class="splash-title">DREN IDE</div>
+      <div class="splash-message">Cargando...</div>
+      <div class="splash-progress"></div>
+    </div>
+  </div>
+
+  <header class="top-toolbar">
+    <div class="toolbar-section">
+      <button class="menu-button" id="fileButton">File</button>
+      <div class="dropdown" id="fileMenu">
+        <button data-action="create-project">Crear proyecto</button>
+        <button data-action="create-from-world">Crear desde mundo</button>
+        <button data-action="open-project">Abrir proyecto</button>
+        <button data-action="exit">Salir</button>
+      </div>
+      <button class="menu-button" id="editButton">Edit</button>
+      <div class="dropdown" id="editMenu">
+        <button data-action="undo">Undo</button>
+        <button data-action="redo">Redo</button>
+      </div>
+    </div>
+    <div class="toolbar-title">DREN Datapack Blockly IDE - 1.20.1</div>
+  </header>
+
+  <main class="workspace">
+    <aside class="sidebar project-tree">
+      <div class="panel-title">Proyecto</div>
+      <div class="panel-content" id="projectTree">Ningún proyecto abierto</div>
+    </aside>
+    <aside class="sidebar block-library">
+      <div class="panel-title">Bloques</div>
+      <div class="panel-content" id="blockLibrary">
+        <div class="block-item">Función</div>
+        <div class="block-item">Regla</div>
+        <div class="block-item">Etiqueta</div>
+      </div>
+    </aside>
+
+    <section class="editor-area">
+      <div class="editor-header">Editor de bloques</div>
+      <div class="editor-canvas" id="editorCanvas">
+        <div class="placeholder">Crea un proyecto para comenzar a editar bloques.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom-panel">
+    <div class="panel tabs">
+      <button class="tab active" data-panel="terminalPanel">Terminal</button>
+      <button class="tab" data-panel="problemsPanel">Problems</button>
+    </div>
+    <div class="panel-content bottom-content">
+      <div class="panel-pane" id="terminalPanel">PowerShell emulado listo...</div>
+      <div class="panel-pane hidden" id="problemsPanel">No se han detectado errores.</div>
+    </div>
+  </footer>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
